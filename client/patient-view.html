@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Live Queue Status</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>City Care Clinic</h1>
+            <p id="date-time"></p>
+        </header>
+
+        <main class="status-cards">
+            <div class="card current-patient">
+                <h3>Now Serving</h3>
+                <div class="big-number" id="current-token">--</div>
+                <p>Please be ready if your number is next</p>
+            </div>
+
+            <div class="info-grid">
+                <div class="card">
+                    <h4>Patients Ahead</h4>
+                    <div class="med-number" id="remaining-count">0</div>
+                </div>
+
+                <div class="card">
+                    <h4>Est. Wait Time</h4>
+                    <div class="med-number" id="wait-time">0 Mins</div>
+                </div>
+            </div>
+
+            <div class="status-indicator" id="status-bar">
+                <span id="status-text">Checking Status...</span>
+            </div>
+        </main>
+
+        <footer>
+            <p>Live update every 10 seconds • Refresh not required</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

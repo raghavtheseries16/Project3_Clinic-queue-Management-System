@@ -1,0 +1,61 @@
+:root {
+    --primary: #0056b3;
+    --secondary: #eef4fb;
+    --success: #28a745;
+    --warning: #ffc107;
+    --text: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    color: var(--text);
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header { text-align: center; margin-bottom: 30px; color: var(--primary); }
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.big-number { font-size: 4rem; font-weight: bold; color: var(--primary); }
+.med-number { font-size: 2rem; font-weight: bold; color: var(--text); }
+
+.info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+
+.status-indicator {
+    padding: 10px;
+    border-radius: 10px;
+    background: var(--success);
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Admin Buttons */
+.btn {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-add { background: var(--primary); color: white; }
+.btn-next { background: var(--success); color: white; }
+.btn-reset { background: #dc3545; color: white; margin-top: 30px; font-size: 0.8rem; opacity: 0.7;}

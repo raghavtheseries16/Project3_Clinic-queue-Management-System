@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Security (Database passwords/links)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+package-lock.json

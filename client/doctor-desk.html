@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediQueue | Doctor Control Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body">
+    <div class="container">
+        <header>
+            <h1>Management Console</h1>
+            <p class="subtitle">Clinic Operations Dashboard</p>
+        </header>
+
+        <section class="controls">
+            <div class="card stats-card">
+                <div class="stat-group">
+                    <div class="stat-item">
+                        <span class="stat-label">Total in Queue</span>
+                        <strong id="admin-count">0</strong>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-label">Now Serving</span>
+                        <strong id="admin-token">--</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Queue Controls</h3>
+                <div class="btn-group">
+                    <button class="btn btn-add" onclick="updateQueue('add')">
+                        + Add New Patient
+                    </button>
+                    <button class="btn btn-next" onclick="updateQueue('next')">
+                        Call Next Patient
+                    </button>
+                </div>
+            </div>
+
+            <div class="card danger-zone">
+                <button class="btn btn-reset" onclick="confirmReset()">
+                    Reset Daily Queue
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Confirmation dialog to prevent accidental data loss
+        function confirmReset() {
+            if(confirm("Are you sure you want to clear the entire queue? This action cannot be undone.")) {
+                updateQueue('reset');
+            }
+        }
+    </script>
+</body>
+</html>
